@@ -1,0 +1,45 @@
+{
+  "projectType": "general",
+  "projectName": "Zen",
+  "projectDescription": "A minimal browser-based relaxation experience featuring a zen island scene with looping black noise audio and a calming day/night visual design.",
+  "theme": "willow",
+  "primaryColor": "#09a1ff",
+  "lightColor": "#78cbff",
+  "darkColor": "#1f0021",
+  "navigation": {
+    "groups": [
+      {
+        "group": "Overview",
+        "pages": ["introduction", "how-it-works"]
+      },
+      {
+        "group": "Using Zen",
+        "pages": ["getting-started", "audio-controls", "dark-mode"]
+      },
+      {
+        "group": "Project",
+        "pages": ["project-structure", "self-hosting", "contributing"]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Looping black noise audio for focus and relaxation",
+    "Animated zen island scene with SVG trees, sand, and a glowing moon",
+    "Welcome screen with optional native audio controls",
+    "Smooth fade transition into the scene",
+    "Automatic dark mode support via prefers-color-scheme",
+    "Responsive design using dynamic viewport units",
+    "Zero dependencies — pure HTML, CSS, and JavaScript",
+    "Deployed as a static site on GitHub Pages"
+  ],
+  "publicApiSurface": [
+    "index.html — entry point",
+    "script.js — welcome screen and audio control logic",
+    "style.css — all visual styling and animations",
+    "assets/black-noise.ogg — looping black noise audio",
+    "assets/group-tree.svg — zen tree scenery",
+    "assets/sand.svg — sand/ground scenery",
+    "assets/favicon.png — site icon",
+    "assets/apple-touch-icon.png — iOS home screen icon"
+  ]
+}

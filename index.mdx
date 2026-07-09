@@ -1,20 +1,42 @@
 ---
-title: "Introduction"
-description: "Welcome to your project"
+title: "Zen: A Quiet Space for Focus and Calm"
+sidebarTitle: "Home"
+description: "Zen is a minimal browser-based experience that pairs a serene island scene with looping black noise audio to help you focus, relax, or unwind."
 ---
 
-Write a short description of your product here. What it does, who it's for, and what they can accomplish with it.
+Zen is a zero-dependency static web experience that loads instantly in any browser. Open it, click **Enter Zen**, and let a gentle black noise loop and a hand-crafted island scene do the rest. There is nothing to install, no account to create, and no settings to configure — just a quiet place to breathe.
+
+<CardGroup cols={2}>
+  <Card title="Get Started" icon="play" href="/getting-started">
+    Open Zen in your browser and learn how to use the welcome screen and audio controls.
+  </Card>
+  <Card title="How It Works" icon="gears" href="/how-it-works">
+    Understand the audio engine, animations, and dark-mode system under the hood.
+  </Card>
+  <Card title="Self-Hosting" icon="server" href="/self-hosting">
+    Fork the repo and deploy your own instance on GitHub Pages or any static host.
+  </Card>
+  <Card title="Contributing" icon="code-pull-request" href="/contributing">
+    Report a bug, suggest a feature, or open a pull request.
+  </Card>
+</CardGroup>
+
+## What is Zen?
+
+Zen is a single-page static site — pure HTML, CSS, and JavaScript with no build step and no runtime dependencies. It renders a peaceful island vista: a sandy shore, a cluster of trees, and a glowing moon against a sky-blue gradient. A looping black noise track plays in the background, providing a consistent auditory backdrop that masks distractions.
+
+<Steps>
+  <Step title="Visit the site">
+    Go to [mr-sunset.github.io/zen](https://mr-sunset.github.io/zen) in any modern browser.
+  </Step>
+  <Step title="Enable controls (optional)">
+    Check the **Controls** box on the welcome screen if you want a native audio player for volume adjustment or pausing.
+  </Step>
+  <Step title="Enter Zen">
+    Click **Enter Zen**. The welcome screen fades away and the island scene takes over.
+  </Step>
+</Steps>
 
 <Tip>
-  Ready to make this your own? Start by editing this page. Update your `docs.json` file to customize your site. Then fill out the [Quickstart](/quickstart) page.
+  Enabling audio controls is recommended on desktop. On mobile the autoplay policy of some browsers requires you to toggle controls off and back on to start the sound.
 </Tip>
-
-<Card title="Quickstart" icon="rocket" href="/quickstart">
-  This card links to the quickstart page in your project.
-</Card>
-<Card title="Components" icon="puzzle-piece" href="https://mintlify.com/docs/components">
-  Add cards, callouts, steps, tabs, and more to design and structure your pages.
-</Card>
-<Card title="Settings" icon="gear" href="https://mintlify.com/docs/organize/settings">
-  Set your site name, branding, and navigation in the `docs.json` file.
-</Card>

@@ -1,0 +1,57 @@
+---
+title: "Zen: Minimal Noise and Scenery for Deep Focus"
+sidebarTitle: "Introduction"
+description: "Learn what Zen is, who it's for, and how its black noise audio and island scenery come together to create a distraction-free environment."
+---
+
+Zen is a minimal static web experience designed to help you focus, unwind, or fall asleep. It combines a looping black noise audio track with a hand-crafted island scene — a sandy shore, a silhouetted palm tree, and a glowing moon — all delivered from a single HTML page with zero external dependencies. This page introduces what Zen is, what it looks like across light and dark themes, and why it works.
+
+## What Zen is
+
+Zen is a zero-dependency static page composed of three files: `index.html`, `script.js`, and `style.css`, plus a small `assets/` folder. There is no build step, no framework, and no backend. Open the file in a browser (or serve it from any static host) and it runs immediately.
+
+The visual centerpiece is a layered island scene: a full-width sand SVG anchored to the bottom of the viewport, a centered palm tree group rising above it, and a small glowing moon in the upper corner. The scene is purely decorative — its purpose is to give your eyes something calm to rest on while the audio does the real work.
+
+Zen ships with two color themes that follow the operating system preference automatically via `prefers-color-scheme`:
+
+| Theme | Background gradient | Mood |
+|-------|-------------------|------|
+| **Light** | `#78cbff` → `#09a1ff` sky blue | Open daytime sky |
+| **Dark** | `#1f0021` → `#000` deep purple-black | Late-night stillness |
+
+<Note>
+No manual theme toggle is needed. As soon as the OS switches between light and dark mode, the background gradient, welcome container border, moon color, and tree brightness all update automatically.
+</Note>
+
+## Key features
+
+<CardGroup cols={2}>
+  <Card title="Black noise audio" icon="waveform" href="/introduction">
+    A looping `.ogg` black noise track plays automatically on entry. An optional controls checkbox surfaces the native browser audio bar for volume adjustment and pause.
+  </Card>
+  <Card title="Island scenery" icon="image" href="/how-it-works">
+    The scene layers a full-width `sand.svg`, a centered `group-tree.svg`, and a CSS-drawn `#moon` circle with a yellow glow — no canvas, no WebGL.
+  </Card>
+  <Card title="Welcome screen" icon="door-open" href="/how-it-works">
+    A frosted-glass welcome card greets the user, explains the experience, and fades out gracefully with a 0.12 s CSS animation when "Enter Zen" is clicked.
+  </Card>
+  <Card title="Dark mode support" icon="moon" href="/dark-mode">
+    Full `prefers-color-scheme: dark` support adjusts gradients, borders, button colors, tree brightness, and the moon tone — no JavaScript required.
+  </Card>
+  <Card title="Responsive layout" icon="mobile" href="/project-structure">
+    The layout uses `100dvw` / `100dvh` units and `object-fit: cover` on the sand image so the scene fills any screen size correctly, including mobile browsers with dynamic toolbars.
+  </Card>
+  <Card title="Zero dependencies" icon="cube" href="/self-hosting">
+    No npm, no bundler, no CDN fonts. Every byte ships in the repo. Self-host on GitHub Pages, Netlify, Vercel, or any file server in under a minute.
+  </Card>
+</CardGroup>
+
+## Why black noise?
+
+Most people are familiar with white noise (equal energy at all frequencies) and pink noise (energy falling off gradually with frequency). Black noise sits at the opposite extreme: its energy is concentrated at very low frequencies, rolling off steeply so that higher frequencies contribute almost nothing to the overall sound. The result is a deep, barely-perceptible rumble — closer to the distant hum of a sleeping city or the sub-bass of a quiet ocean than the harsh hiss of white noise.
+
+Because black noise occupies such a narrow low-frequency band, it blends into the background without competing for your attention. It masks sudden environmental interruptions (keyboard clicks, passing traffic, conversations) without introducing a new, distracting texture. That makes it especially effective for sustained focus work, reading, or winding down before sleep.
+
+<Tip>
+If the audio does not start automatically — which is common in browsers that block autoplay before a user gesture — enable the **Controls** checkbox on the welcome screen, then disable it again. Toggling the checkbox attaches the native browser audio element, which counts as a user interaction and typically unblocks playback.
+</Tip>
