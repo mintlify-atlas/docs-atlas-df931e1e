@@ -1,7 +1,7 @@
 ---
-title: "Zen Project Structure and File Reference"
+title: "A Guide to Zen Project Structure and File Reference"
 sidebarTitle: "Project Structure"
-description: "Explore Zen's deliberately minimal codebase — three core files plus a small assets folder — and learn what each piece does."
+description: "Explore Zen's deliberately minimal codebase — three core files plus a small assets folder — and understand what each one does."
 ---
 
 Zen is a deliberately minimal codebase: three source files and a handful of assets are all it takes to deliver the full experience. Understanding the layout makes it straightforward to fork the project, swap out scenery, change the audio track, or restyle the palette without ever touching a build tool.
@@ -69,8 +69,8 @@ latest changes, the `<link>` and `<script>` tags in `index.html` append a
 version query string:
 
 ```html
-<link rel="stylesheet" href="style.css?v=3" />
-<script src="script.js?v=3" defer></script>
+<link rel="stylesheet" href="style.css?v=3">
+<script src="script.js?v=3"></script>
 ```
 
 The `?v=3` suffix is treated by the browser as part of the URL, so it fetches
